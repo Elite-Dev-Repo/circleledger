@@ -1,5 +1,7 @@
 # CircleLedger
 
+Demo video: https://youtu.be/e02KIxOldL4
+
 Rotating savings circles — ajo / esusu / ROSCA — as a Gno realm, with escrowed contributions and automatic pot payout.
 
 A fixed group contributes the same amount every round. Each round, the whole pot is paid automatically to the next member in the payout order. Every member receives the pot exactly once, then the circle completes. Contributions are held by the realm, never by the organizer, and there is no admin withdrawal: the realm only sends coins as a round pot to the scheduled recipient, or as refunds of the current round if the organizer dissolves the circle.
